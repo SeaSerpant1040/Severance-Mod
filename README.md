@@ -8,7 +8,7 @@
 [![Minecraft](https://shields.io)](https://minecraft.net)
 [![Issues](https://shields.io)](../../issues)
 
-**[📥 Download on Modrinth](https://modrinth.com) &nbsp;•&nbsp; [🐛 Report a Bug](../../issues/new?template=bug_report.md) &nbsp;•&nbsp; [📜 Credits](./CREDITS.md) &nbsp;•&nbsp; [⚖️ License](./LICENSE.md)**
+**[📥 Download on Modrinth](https://modrinth.com/project/severance) &nbsp;•&nbsp; [🐛 Report a Bug](../../issues/new?template=bug_report.md) &nbsp;•&nbsp; [📜 Credits](./CREDITS.md) &nbsp;•&nbsp; [⚖️ License](./LICENSE.md)**
 
 ---
 
