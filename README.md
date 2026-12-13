@@ -3,10 +3,11 @@
 # 🩸 ✦ S E V E R A N C E ✦ 🩸
 ### *「 Whoever holds the seal commands the blood within. 」*
 
-[![Fabric](https://shields.io)](https://fabricmc.net)
-[![Fabric API](https://shields.io)](https://modrinth.com)
-[![Minecraft](https://shields.io)](https://minecraft.net)
-[![Issues](https://shields.io)](../../issues)
+[![Fabric](https://img.shields.io/badge/Loader-Fabric-c8a96a?style=for-the-badge&logo=fabric&logoColor=white)](https://fabricmc.net/)
+[![Fabric API](https://img.shields.io/badge/Requires-Fabric%20API-e5a03b?style=for-the-badge&logo=fabric&logoColor=white)](https://modrinth.com/mod/fabric-api)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-47a248?style=for-the-badge&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SeaSerpant1040)
+
 
 **[📥 Download on Modrinth](https://modrinth.com/project/severance) &nbsp;•&nbsp; [🐛 Report a Bug](../../issues/new?template=bug_report.md) &nbsp;•&nbsp; [📜 Credits](./CREDITS.md) &nbsp;•&nbsp; [⚖️ License](./LICENSE.md)**
 
